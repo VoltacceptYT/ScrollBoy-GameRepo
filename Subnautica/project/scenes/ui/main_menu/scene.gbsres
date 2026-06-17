@@ -20,8 +20,9 @@
       "id": "82ba937b-2e7f-4044-a567-50f9c91be84d",
       "command": "EVENT_MUSIC_PLAY",
       "args": {
-        "musicId": "24c196c1-3161-48f3-b7cf-766897558e6d",
-        "loop": false
+        "musicId": "98a04f41-6714-4a44-bff9-eb4a7735c1fe",
+        "loop": false,
+        "__collapse": false
       }
     },
     {
